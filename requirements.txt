@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────────────────────────
+# Status Checker — Tor Edition
+# Copyright Integrity International (CII)
+#
+# Install all dependencies:
+#   pip install -r requirements.txt
+#
+# Or use the build script which installs automatically:
+#   .\build.ps1
+# ─────────────────────────────────────────────────────────────────
+
+# GUI
+customtkinter>=5.2.2
+
+# Async HTTP client + SOCKS5/Tor proxy support
+aiohttp>=3.9.0
+aiohttp-socks>=0.8.0
+
+# HTTP (token validation, synchronous calls)
+requests>=2.31.0
+certifi>=2024.0.0
+
+# Tor process management (stem controls Tor bootstrap)
+stem>=1.8.2
+
+# Data input — read CSV / Excel / TXT URL lists
+pandas>=2.0.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# Image handling (icon conversion, in-app images)
+pillow>=10.0.0
+
+# EXE builder (only needed for developers building the .exe)
+pyinstaller>=6.0.0
